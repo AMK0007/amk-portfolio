@@ -1,0 +1,3 @@
+A positive expense variance means actual spending exceeded the budget. Department totals are compared within the same reporting period.
+
+Late invoices are assigned to the period on the posting date. The reconciliation report shows adjustments separately from the original delivery.

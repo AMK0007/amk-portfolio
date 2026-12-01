@@ -1,0 +1,3 @@
+The retry policy allows three attempts for temporary upstream failures. Each attempt waits longer than the previous one. Permanent validation errors go directly to the review queue.
+
+Every accepted batch receives a unique delivery identifier. The loader records a checksum so a repeated delivery can be skipped safely.

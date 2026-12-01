@@ -1,0 +1,13 @@
+month,department,budget,actual
+2026-01,Infrastructure,18000,19900
+2026-01,Operations,12500,11950
+2026-01,Product,8200,8250
+2026-01,Support,6200,6080
+2026-02,Infrastructure,18000,21800
+2026-02,Operations,12500,12480
+2026-02,Product,8200,7950
+2026-02,Support,6200,6230
+2026-03,Infrastructure,19000,20400
+2026-03,Operations,13200,12530
+2026-03,Product,8500,9420
+2026-03,Support,6200,6040

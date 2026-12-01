@@ -1,0 +1,3 @@
+A reviewer checks a proposed field mapping when two target columns have similar meanings. The review record includes example values and a short explanation.
+
+Missing department codes are flagged during validation. A blank cost centre must be resolved before the reporting batch is approved.

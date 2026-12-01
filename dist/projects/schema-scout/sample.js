@@ -1,0 +1,1 @@
+const SAMPLE = "Posting Date,GL Code,Cost Centre,Net Amount,Memo,Region Tag\n2026-03-01,5100,Platform,1250.00,Compute reservation,North\n2026-03-04,5200,Ops,415.50,Equipment repair,West\n2026-02-30,5110,Platform,98.00,Storage fee,North\n2026-03-10,5200,,pending,Pending invoice,West\n2026-03-15,5300,Support,520.00,Service fees,South";
