@@ -4,4 +4,4 @@
 
 Open dist/index.html locally or serve dist/ from a static web host. Each project in dist/projects/ is independent and has its own README, fixtures, tests, and browser entry point. Run all tests from the root with `node --test dist/projects/*/test.cjs`.
 
-The terrain illustration is an original procedurally generated wireframe. Its Python source is in artwork/terrain.py (Pillow and NumPy). The bundled WebP needs no build step. Each Source ZIP on the portfolio contains the corresponding standalone project.
+The homepage includes a drag-to-rotate trefoil sculpture drawn in Canvas, an interactive expense breakdown, and a sample paragraph search. The two previews reuse the calculation and ranking functions from the standalone demos.
